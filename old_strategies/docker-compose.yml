@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+services:
+  directional-scalper:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./configs:/code/configs
+    working_dir: /code
+    command: python3 bot.py --mode hedge --symbol GALAUSDT --iqty 1 --tg off
+    

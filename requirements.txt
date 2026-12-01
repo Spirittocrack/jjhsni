@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# the bot
+ccxt==4.5.98
+numpy>=2.1
+# the backtest and its downloader
+numba>=0.61
+requests>=2.33
